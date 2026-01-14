@@ -2,7 +2,7 @@
 | Date    | Start Time | Duration
 | -------- | ------- | -------  |
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 15:00 | 90 mins
-| [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 15:00 | 90 mins
+| [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
 
 
 
