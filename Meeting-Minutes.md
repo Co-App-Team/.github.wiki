@@ -69,3 +69,31 @@ The following were in the agenda but not thoroughly discussed due to time constr
 8. Decide on commit message conventions.
 
 ### January 13, 2026
+
+<u>**Decisions Made**</u>
+1. Decided to use React-Bootstrap for frontend
+2. Meetings to be regularly held Friday evenings
+3. Features and user stories will be collaboratively written in a Google Doc
+4. We will have 1 dev and 1 prod db
+5. Feature and user story issues will be created in the .github repo, with dev tasks to be created in their respective repository(ies)
+6. Meeting minutes to be hosted in the wiki for the .github repository
+7. "Agendas" will be made in a Google Doc (that is, we will have a "to discuss" Google Doc which we will throw things into for group discussion, then delete once discussed)
+
+<u>**Action items**</u>
+1. Creating a .github repo: @Geet
+2. Creating a Google Doc for feature ideas: @Geet
+3. Creating a Google Doc for agendas: @Geet
+4. Create 2 feature ideas with brief user stories, and put them in a Google doc: @everyone
+5. Create a repo and set up a React project for the frontend: @nik
+6. Set up husky + prettier + eslint for frontend once repo is made: @Aidan
+
+**For next time:**
+
+7. What do we need to prepare for our TA meeting, and when is it
+8. Code review and branching standards
+- iirc we had mentioned doing feature branches, a develop branch to merge features into, and a main branch for releases
+9. Commit message format
+
+**On hold:**
+
+10. Project manager role
