@@ -2,6 +2,7 @@
 | Date    | Start Time | Duration
 | -------- | ------- | -------  |
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 15:00 | 90 mins
+| [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 15:00 | 90 mins
 
 
 
@@ -66,3 +67,5 @@ The following were in the agenda but not thoroughly discussed due to time constr
 6. Decide code review rules (how many 👍🏻 before a PR is merged in)
 7. Decide code branching practices.
 8. Decide on commit message conventions.
+
+### January 13, 2026
