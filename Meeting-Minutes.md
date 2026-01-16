@@ -72,7 +72,7 @@ The following were in the agenda but not thoroughly discussed due to time constr
 
 <u>**Decisions Made**</u>
 1. Decided to use React-Bootstrap for frontend
-2. Meetings to be regularly held Friday evenings
+2. Meetings to be regularly held Monday evenings
 3. Features and user stories will be collaboratively written in a Google Doc
 4. We will have 1 dev and 1 prod db
 5. Feature and user story issues will be created in the .github repo, with dev tasks to be created in their respective repository(ies)
