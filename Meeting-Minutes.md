@@ -3,7 +3,7 @@
 | -------- | ------- | -------  |
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 19:00 | 90 mins
 | [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
-| [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | x mins
+| [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | 98 mins
 
 
 
@@ -101,4 +101,125 @@ The following were in the agenda but not thoroughly discussed due to time constr
 
 ### January 19, 2026
 
+<u>**Questions for TA / Clarifications**</u>
+
+1. Sprint overlap:
+   - Sprint 2 items appearing in Sprint 1
+   - What will / will not be evaluated during the Sprint 1 evaluation
+2. URI / key security:
+   - Expectations vs. decisions left up to the team
+3. Evaluation rubric “Tasks”:
+   - What does “tasks” mean exactly?
+   - Likely development tasks, but weekly breakdown is confusing
+4. Docker:
+   - Do Docker images need to be pushed to Docker Hub?
+5. Proposal:
+   - Acceptance criteria for user stories?
+   - Can the proposal exceed 2 pages?
+
+<u>**Sprint 1 Rubric Checklist**</u>
+
+- Block diagram: **Done?** (verify)
+- DTO additions: **need clarification**
+- High-level user stories: GitHub issues **Done**
+- Meeting minutes: **Done** (in wiki)
+- Descriptive commit logs: **Done**
+
+<u>**Task Breakdown & Planning**</u>
+
+1. Need clarification on what “tasks” means (assumed dev tasks)
+2. Concern about potentially large number of tasks, below is a proposed approach.
+
+**Proposed approach:**
+- Ask TA for clarification
+- If dev-task heavy:
+  - Each member owns one feature and writes all dev tasks
+  - Swap features to catch missing tasks  
+  **OR**
+  - Assign 1 frontend + 1 backend developer per 2 features
+
+<u>**Repository & Proposal Setup**</u>
+
+1. Proposal must include:
+   - Project summary & vision - **Eric**
+   - List of technologies - **Niko**
+2. Acceptance criteria for user stories:
+   - Add if required (pending clarification)
+
+<u>**Deployment**</u>
+
+1. **Geet** will investigate manual one-click deployment
+2. Frontend and backend already hosted on **Render**
+
+<u>**Commit Message Convention**</u>
+
+1. Summary (commit title)
+2. Detailed information (optional)
+
+<u>**TA Meeting**</u>
+
+- **January 30**
+- Last day of sprint
+
+<u>**API Documentation**</u>
+
+1. Documentation to live in backend docs
+2. Existing format will be followed
+
+**Error handling approach:**
+- Backend generates error codes + messages
+- HTTP response body includes error details for frontend use
+- Backend uses enums for error codes
+- Frontend uses a string file for user-facing messages
+- Issues to be created on both frontend and backend to support this
+- Frontend maps known error codes to user-friendly messages
+- Fallback to backend message if code is unknown
+
+**Example:**
+```json
+{
+  "timestamp": "2026-01-19T22:41:12Z",
+  "status": 400,
+  "code": "EMAIL_ALREADY_EXISTS",
+  "message": "Email already exists",
+  "path": "/api/v1/users"
+}```
+
+<u>**API Interface for Upcoming Features**</u>
+
+- Each feature has:
+  - 1 frontend developer
+  - 1 backend developer
+- Responsibilities:
+  - Development tasks for that feature and its user stories
+  - API documentation
+- Reviews via PR with links to dev tasks and API docs
+
+**Feature assignments:**
+
+- **User Authentication** (create account, login, logout, change password)  
+  - FE: Aidan  
+  - BE: Eric  
+
+- **Log Job Applications** (create, delete, update status, edit details)  
+  - FE: Kate  
+  - BE: Geet  
+
+- **Application Filter / Search** (company profile, filter by status, sort by date)  
+  - FE: Niko  
+  - BE: Bao  
+
+**Deadline:** Before next meeting, **Monday, Jan 26 (tentative)**
+
+<u>**Coding / Style Conventions**</u>
+
+- Google Java Style Guide (excluding Javadocs):  
+  https://google.github.io/styleguide/javaguide.html
+
+<u>**Branching Strategy**</u>
+
+1. One branch per dev task
+2. Branch from `development`
+3. Merge into `main`
+4. Strategy already documented in contributions markdown file
 
