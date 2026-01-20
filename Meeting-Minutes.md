@@ -3,6 +3,7 @@
 | -------- | ------- | -------  |
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 19:00 | 90 mins
 | [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
+| [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | x mins
 
 
 
@@ -97,3 +98,7 @@ The following were in the agenda but not thoroughly discussed due to time constr
 **On hold:**
 
 10. Project manager role
+
+### January 19, 2026
+
+
