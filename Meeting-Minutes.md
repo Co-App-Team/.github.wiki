@@ -183,7 +183,8 @@ The following were in the agenda but not thoroughly discussed due to time constr
   "code": "EMAIL_ALREADY_EXISTS",
   "message": "Email already exists",
   "path": "/api/v1/users"
-}```
+}
+```
 
 <u>**API Interface for Upcoming Features**</u>
 
