@@ -4,7 +4,8 @@
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 19:00 | 90 mins
 | [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
 | [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | 98 mins
-| [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026)  | 19:00 | X mins
+| [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026)  | 19:00 | 95 mins
+| [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | X mins
 
 
 ## Meeting Notes: 
@@ -225,3 +226,36 @@ The following were in the agenda but not thoroughly discussed due to time constr
 4. Strategy already documented in contributions markdown file
 
 ### January 26, 2026
+
+**Task splitting up.**
+
+- Should we split up work according to feature? E.g. a person takes care of feature 1, while another person works on feature 2?
+- Geet suggested that we may not always want to stick to that. More flexible approach can be used, since some features may have some similar dev tasks, it will be more efficient if someone picks up them all up since they are more familiar with them.
+- We should decide who does what in the weekly meeting according to what we have done so far and what is coming up next.
+
+**Implementation planning**
+
+We spent the majority of meeting time to create a tentitive planning together for each week of each sprint. The table was created at the end of Project proposal.
+
+**Rubric for each sprint checking**
+- For sprint 1, the only thing we need to complete left is the proposal
+- We need to complete testing plan for sprint 2 on the first week of the sprint (include in the table)
+- Unit test and integration test can be complete at the same time for backend as the way we set up MongoDB instance for testing using Docker.
+- We need to do presentation in sprint 3. We plan to work on it at the end of sprint 3.
+
+TODO items
+
+- Create backend dev tasks on Github for feature 1 @bao (Done)
+- Create backend dev tasks on Github for feature 2 @geet
+- Create backend dev tasks on Github for feature 3 @eric
+- Create frontend dev tasks on Github for feature 1 @aidan
+- Create frontend dev tasks on Github for feature 2 @kate
+- Create frontend dev tasks on Github for feature 3 @nik
+- Implement user story 1 for feature 1 for backend @bao (Done)
+- Implement user story 2 and 3 for feature 1 for backend @bao
+- Finalize and submit presetation @nik (Done)
+- Merge PR for API docs for feature 1,2,3 @everyone.
+- Add acceptance criteria for feature 4 and 5
+- Finalize proposal; format it to markdown and upload it on .github repo and submit it on UMLearn
+
+### Febuary 02, 2026
