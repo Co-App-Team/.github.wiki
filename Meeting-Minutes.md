@@ -261,4 +261,37 @@ TODO items
 - Update README on the backend to include a brief introduction about the project
 
 
-### Febuary 02, 2026
+### February 02, 2026
+
+**Duration:** 42 mins
+
+<u>**Common API & Utilities**</u>
+
+1. **Architecture Discussion:**
+   - Discussed the implementation of a "Common" API (initiated by Eric and Niko).
+   - **DRY Principle:** We need a central location for utility methods and shared data structures to avoid code duplication across modules.
+   - **Cross-Screen Utility:** This allows information to be accessed by multiple screens/controllers without belonging to a single specific collection.
+   - *Action:* Review the `common-api` structure currently on GitHub.
+
+<u>**Documentation & Diagrams**</u>
+
+1. **Sequence Diagrams:**
+   - Frontend developers will create sequence diagrams for their respective assigned features.
+2. **Testing:**
+   - Formal testing plans and infrastructure are moved to a later phase once the core implementation is further along.
+
+<u>**Task Assignment & Planning**</u>
+
+1. **Sprint 2 Strategy:**
+   - We are assigning tickets for the remainder of the sprint today to provide a clear roadmap.
+   - While tasks are assigned for the whole sprint, we have established **guaranteed deliverables** for next week to ensure steady progress.
+2. **Backend Team Assignments:**
+   - **Bao:** Continuing implementation of Feature 1, plans to complete by the end of next week, though this is a flexible deadline.
+   - **Geet:** Taking ownership of all **Feature 2** dev tasks.
+   - **Eric:** Taking ownership of all **Feature 4** dev tasks.
+   - **Immediate Deliverable for Eric and Geet (Next Week):** All Object Models and DTOs must be completed.
+   - **Next Phases:** 1. Services & Controllers -> 2. Final API Integration.
+3. **Frontend Team Assignments:**
+   - Tasks assigned based on feature ownership.
+   - Set a **two-week deadline** for dev task completion.
+   - Reconfirmed the existing branching strategy.
