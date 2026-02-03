@@ -5,7 +5,7 @@
 | [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
 | [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | 98 mins
 | [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026)  | 19:00 | 95 mins
-| [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | X mins
+| [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | 42 mins
 
 
 ## Meeting Notes: 
