@@ -293,5 +293,8 @@ TODO items
    - **Next Phases:** 1. Services & Controllers -> 2. Final API Integration.
 3. **Frontend Team Assignments:**
    - Tasks assigned based on feature ownership.
+      - Aidan: Feature 1
+      - Kate: Feature 2
+      - Niko: Feature 4
    - Set a **two-week deadline** for dev task completion.
-   - Reconfirmed the existing branching strategy.
+   - Reconfirmed the existing branching strategy. Considered feature based branching.
