@@ -300,7 +300,7 @@ TODO items
    - Set a **two-week deadline** for dev task completion.
    - Reconfirmed the existing branching strategy. Considered feature based branching.
 
-### Febuary 9th
+### Febuary 09, 2026
 
 **Length: 50mins**
 
