@@ -260,6 +260,7 @@ TODO items
 - Update README on the frontend to include a brief introduction about the project
 - Update README on the backend to include a brief introduction about the project
 
+# Sprint 2
 
 ### February 02, 2026
 
@@ -298,3 +299,40 @@ TODO items
       - Niko: Feature 4
    - Set a **two-week deadline** for dev task completion.
    - Reconfirmed the existing branching strategy. Considered feature based branching.
+
+### Meeting minutes Feb 9
+
+**Length: 50mins**
+
+Sequence diagrams back-end?
+- High level back-end modules + database
+- No need to go into detail about which services talk to other services
+
+Testing Plan?
+- Looks like it would be better near the end of the sprint
+- Essentially a report on our roles and how we tested
+
+Integration vs Unit Testing
+- Integration: Testing relationships between API, database, services, etc.
+- "Testing the API flow from the Login Feature to the User Profile Feature." -> If we do something in API module, does it affect the User Profile Feature
+- Proposal: "Pick and choose the features whether we test with real db or between backend modules"
+
+Note from Bao:
+- He wrote logic tests using a real DB for unit tests, controller uses mocked DB
+
+Questions for testing:
+- Can we just get an "end user" for acceptance tests or do we have to automate it?
+- ...
+
+1) We'll look at testing plan next week
+2) We'll get our tickets in by Feb 20th
+
+Backend
+- Clarification of "username" DTO field to use JWT token instead
+- DTO is for transferring data across layers, can have both JWT and DTO concurrently
+- Keep both userId and email, but make sure that the user never sees the userId
+
+Think about load balancing now?
+- Don't over-do it right now and overoptimize
+- Write good code, and if things break when we load test then we fix it later
+- 3 requests per second, 20 concurrent users 
