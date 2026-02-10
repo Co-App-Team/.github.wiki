@@ -336,3 +336,7 @@ Think about load balancing now?
 - Don't over-do it right now and overoptimize
 - Write good code, and if things break when we load test then we fix it later
 - 3 requests per second, 20 concurrent users 
+
+Next meeting:
+- Feb 19th class time, deadline for all tasks on Feb 19th
+- Meet again on monday, Feb 23rd we meet and wrap up the sprint
