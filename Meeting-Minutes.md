@@ -300,7 +300,7 @@ TODO items
    - Set a **two-week deadline** for dev task completion.
    - Reconfirmed the existing branching strategy. Considered feature based branching.
 
-### Meeting minutes Feb 9
+### Febuary 9th
 
 **Length: 50mins**
 
