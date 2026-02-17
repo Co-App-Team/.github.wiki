@@ -6,6 +6,10 @@
 | [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | 98 mins
 | [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026)  | 19:00 | 95 mins
 | [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | 42 mins
+| [Febuary 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-09-2026)  | 19:00 | 50 mins
+| [Febuary 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-16-2026)  | 19:00 | 35 mins
+
+
 
 
 ## Meeting Notes: 
@@ -340,3 +344,84 @@ Think about load balancing now?
 Next meeting:
 - Feb 19th class time, deadline for all tasks on Feb 19th
 - Meet again on monday, Feb 23rd we meet and wrap up the sprint
+
+### Febuary 16, 2026
+
+## Objective
+Keep this week’s meeting brief and end early so everyone can focus on implementation.  
+We will meet on **Thursday (during class time)**, with the goal of completing all implementations by that meeting.
+
+---
+
+## Deadlines & Task Assignments
+
+### 1. Sequence Diagrams  
+**Deadline:** Before the meeting on **Thursday, Feb 19**
+
+Complete sequence diagrams for all user stories:
+
+- **Feature 1** – Aidan  
+- **Feature 2** – Kate  
+- **Feature 4** – Nik  
+
+---
+
+### 2. Backend Updates to Sequence Diagrams  
+**Deadline:** **Monday, Feb 23**
+
+Backend team responsibilities:
+- Review text-based sequence diagrams from the frontend team  
+- Add high-level backend components (Service and Database layers)  
+- Export diagrams as PNG files  
+- Push updated diagrams to the GitHub repository  
+
+**Assignments:**
+- **Feature 1** – Bao  
+- **Feature 4** – Eric  
+- **Feature 2** – Geet  
+
+---
+
+### 3. Implementation  
+**Deadline:** Before meeting on **Thursday, Feb 19**
+
+All feature implementations must be completed before Thursday’s meeting.
+
+---
+
+### 4. Testing Plan  
+**Discussion Date:** **Thursday, Feb 19**
+
+We will review and finalize the testing plan during the meeting.
+
+---
+
+### 5. Acceptance Testing  
+**Deadline:** **Tuesday, Feb 24**
+
+- **Feature 1** – Aidan  
+- **Feature 2** – Kate  
+- **Feature 4** – Nik  
+
+Frontend team responsibilities:
+- Perform testing according to the User Acceptance Test plan  
+- Take screenshots of test results  
+- Include screenshots in the documentation  
+- Push documentation updates to the GitHub repository  
+
+---
+
+### 6. Merge to Main Branch  
+**Deadline:** **Wednesday, Feb 25**
+
+All completed and tested features must be merged into the `main` branch.
+
+---
+
+### 7. TA Demo  
+**Date:** **Friday, Feb 27**
+
+Prepare and conduct the demo for the TA.
+
+
+
