@@ -348,15 +348,15 @@ Next meeting:
 
 ### Febuary 16, 2026
 
-## Objective
+#### Objective
 Keep this week’s meeting brief and end early so everyone can focus on implementation.  
 We will meet on **Thursday (during class time)**, with the goal of completing all implementations by that meeting.
 
 ---
 
-## Deadlines & Task Assignments
+#### Deadlines & Task Assignments
 
-### 1. Sequence Diagrams  
+##### 1. Sequence Diagrams  
 **Deadline:** Before the meeting on **Thursday, Feb 19**
 
 Complete sequence diagrams for all user stories:
@@ -367,7 +367,7 @@ Complete sequence diagrams for all user stories:
 
 ---
 
-### 2. Backend Updates to Sequence Diagrams  
+##### 2. Backend Updates to Sequence Diagrams  
 **Deadline:** **Monday, Feb 23**
 
 Backend team responsibilities:
@@ -383,21 +383,21 @@ Backend team responsibilities:
 
 ---
 
-### 3. Implementation  
+##### 3. Implementation  
 **Deadline:** Before meeting on **Thursday, Feb 19**
 
 All feature implementations must be completed before Thursday’s meeting.
 
 ---
 
-### 4. Testing Plan  
+##### 4. Testing Plan  
 **Discussion Date:** **Thursday, Feb 19**
 
 We will review and finalize the testing plan during the meeting.
 
 ---
 
-### 5. Acceptance Testing  
+##### 5. Acceptance Testing  
 **Deadline:** **Tuesday, Feb 24**
 
 - **Feature 1** – Aidan  
@@ -412,14 +412,14 @@ Frontend team responsibilities:
 
 ---
 
-### 6. Merge to Main Branch  
+##### 6. Merge to Main Branch  
 **Deadline:** **Wednesday, Feb 25**
 
 All completed and tested features must be merged into the `main` branch.
 
 ---
 
-### 7. TA Demo  
+##### 7. TA Demo  
 **Date:** **Friday, Feb 27**
 
 Prepare and conduct the demo for the TA.
