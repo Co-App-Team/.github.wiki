@@ -1,13 +1,15 @@
-| Date    | Start Time | Duration
-| -------- | ------- | -------  |
-| [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 19:00 | 90 mins
-| [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026)  | 12:30 | 15 mins
-| [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026)  | 19:00 | 98 mins
-| [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026)  | 19:00 | 95 mins
-| [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | 42 mins
-| [Febuary 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-09-2026)  | 19:00 | 50 mins
-| [Febuary 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-16-2026)  | 19:00 | 35 mins
-| [Febuary 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-23-2026)  | 18:30 | 25 mins
+| Date | Start Time | Duration |
+|--------|------------|----------|
+| **Sprint 1** |  |  |
+| [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026) | 19:00 | 90 mins |
+| [January 13, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-13-2026) | 12:30 | 15 mins |
+| [January 19, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-19-2026) | 19:00 | 98 mins |
+| [January 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-26-2026) | 19:00 | 95 mins |
+| **Sprint 2** |  |  |
+| [February 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-02-2026) | 19:00 | 42 mins |
+| [February 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-09-2026) | 19:00 | 50 mins |
+| [February 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-16-2026) | 19:00 | 35 mins |
+| [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
 
 # Sprint 1
 
