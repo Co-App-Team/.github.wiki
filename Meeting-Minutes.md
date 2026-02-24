@@ -1,4 +1,3 @@
-# Sprint 1
 | Date    | Start Time | Duration
 | -------- | ------- | -------  |
 | [January 11, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#january-11-2026)  | 19:00 | 90 mins
@@ -10,12 +9,9 @@
 | [Febuary 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-16-2026)  | 19:00 | 35 mins
 | [Febuary 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-23-2026)  | 18:30 | 25 mins
 
+# Sprint 1
 
-
-
-## Meeting Notes: 
-
-### January 11, 2026
+## January 11, 2026
 <u>**Tech Stack**</u>
 
 **Frontend**
@@ -75,7 +71,7 @@ The following were in the agenda but not thoroughly discussed due to time constr
 7. Decide code branching practices.
 8. Decide on commit message conventions.
 
-### January 13, 2026
+## January 13, 2026
 
 <u>**Decisions Made**</u>
 1. Decided to use React-Bootstrap for frontend
@@ -105,7 +101,7 @@ The following were in the agenda but not thoroughly discussed due to time constr
 
 10. Project manager role
 
-### January 19, 2026
+## January 19, 2026
 
 <u>**Questions for TA / Clarifications**</u>
 
@@ -230,7 +226,7 @@ The following were in the agenda but not thoroughly discussed due to time constr
 3. Merge into `main`
 4. Strategy already documented in contributions markdown file
 
-### January 26, 2026
+## January 26, 2026
 
 **Task splitting up.**
 
@@ -267,7 +263,7 @@ TODO items
 
 # Sprint 2
 
-### February 02, 2026
+## February 02, 2026
 
 **Duration:** 42 mins
 
@@ -346,7 +342,7 @@ Next meeting:
 - Feb 19th class time, deadline for all tasks on Feb 19th
 - Meet again on monday, Feb 23rd we meet and wrap up the sprint
 
-### Febuary 16, 2026
+## Febuary 16, 2026
 
 **Objective**
 Keep this week’s meeting brief and end early so everyone can focus on implementation.  
@@ -433,7 +429,7 @@ Prepare and conduct the demo for the TA.
 
 ---
 
-### Febuary 23, 2026
+## Febuary 23, 2026
 
 1. Sprint 2 Progress Updates
 
