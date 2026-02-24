@@ -8,6 +8,7 @@
 | [Febuary 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-02-2026)  | 19:00 | 42 mins
 | [Febuary 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-09-2026)  | 19:00 | 50 mins
 | [Febuary 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-16-2026)  | 19:00 | 35 mins
+| [Febuary 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#febuary-23-2026)  | 18:30 | 25 mins
 
 
 
@@ -423,5 +424,45 @@ All completed and tested features must be merged into the `main` branch.
 
 Prepare and conduct the demo for the TA.
 
+---
 
+### Febuary 23, 2026
+
+#### 1. Sprint 2 Progress Updates
+
+Bao & Eric
+- Completed Sprint 2 work.
+
+Geet
+- Working on Sprint 2 PR and cleanup.
+- Responsible for integration tests.
+
+Aidan
+- Limited progress due to being busy.
+- PR submitted for Feature 1.
+- A few items still require approval.
+- Needs to complete acceptance testing (planned for today, tomorrow, or later this week).
+
+Kate
+- Has not completed acceptance testing.
+- Working on PRs for Feature 2 frontend work.
+
+Niko
+- Has been busy but plans to resume work after midnight tonight.
+- Majority of Feature 4 completed.
+- Will be opening a PR soon.
+- Remaining work: CRUD review user stories.
+- Acceptance tests and testing plan documentation still pending.
+
+#### 2. Goals Before Next Meeting
+- Fix deployment issues.
+- Complete acceptance tests.
+- Finalize testing plan.
+- Finish frontend development (Frontend team).
+- Complete integration tests (Geet).
+
+#### 3. Questions for Professor
+- When is the Sprint 2 deadline?
+- What are the unit test expectations for the testing plan document?
+- Clarification regarding the March 13 presentation.
 
