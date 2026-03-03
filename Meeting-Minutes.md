@@ -603,9 +603,9 @@ Niko
 ## March 03, 2026
 
 The team discussed options and has agreed to present the techniques seminar using these 3 topics:
-Our hosting solution
-Our authentication 
-Our project structure (3 repos)
+- Our hosting solution
+- Our authentication 
+- Our project structure (3 repos)
 
 The goal of the seminar (for each topic) should be to discuss the design decisions made, their rationale, and how they have impacted the project. Note that it was mentioned that our goal should be to talk about it from a design perspective, as opposed to talking about the bugs and errors on their own.
 
