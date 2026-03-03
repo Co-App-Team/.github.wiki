@@ -10,6 +10,7 @@
 | [February 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-09-2026) | 19:00 | 50 mins |
 | [February 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-16-2026) | 19:00 | 35 mins |
 | [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
+| [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
 
 # Sprint 1
 
@@ -470,4 +471,129 @@ Niko
 - When is the Sprint 2 deadline?
 - What are the unit test expectations for the testing plan document?
 - Clarification regarding the March 13 presentation.
+
+---
+
+## March 02, 2026
+
+  
+
+1. Hosting solutions (third party cookie issue)
+
+- Where are we at?
+
+	- On Render, frontend and backend appears as different domains when setting cookies.
+
+	- For it to work, client needs to have third party cookies enabled (some browsers have it disabled by default). So, when being evaluated, we need to ask the TA to enable their third party cookies.
+
+- Another solution: host on Aidan’s domain
+
+	- How much work is it for Aidan?
+
+	- Not much, most of the work has already been done
+
+- Which solution do we go for?
+
+	- Have it on Render for this sprint. In the meantime, Aidan can get it working on his domain. If he gets to successfully, we can transition to using Aidan’s instead.
+
+- Is Render ready for deployment?
+
+	- Yes, just need to be careful with mail servers (?)
+
+- Need to activate paid version on Render starting the day before the deadline and have it up for at least a week
+
+  
+
+2. Updates (+ hard deadlines for any outstanding Sprint 2 work)
+
+- Aidan + Bao + Eric: 100% done
+
+- Geet:
+
+	- still needs to do integration testing (have 2 left): will be done by tonight
+
+	- link dev tasks on Github: low priority, have it done by Tuesday/Wednesday
+
+- Kate:
+
+	-	still needs to connect frontend to backend + do acceptance tests: done by Tuesday
+
+	-	link dev tasks on Github: low priority, have it done by Tuesday/Wednesday
+
+- Niko: 
+	- have PRs up that needs to be reviewed + merged in
+
+- ***Everyone: make sure you close your issues before the deadline!***
+
+  
+
+3. Home page
+
+- Will make the job applications page as the home page (at least for now)
+
+  
+
+4. Sprint 3 feature assignment
+
+- Pairs will stay together
+
+	- Feature 3: Eric + Niko
+
+	- Feature 5: Geet + Kate
+
+	- Feature 6: Bao + Aidan
+
+  
+
+5. Need to setup security scanning?
+
+- This is not required until the final sprint so can be put on hold
+
+- The only _new_ thing we need for the next sprint is mutation testing
+
+  
+
+6. Discuss the technique seminar
+
+- Technique seminar is next Thursday (March 12)
+
+- Other teams will be grading us as well
+
+	- So we need to make the presentation as enjoyable as possible
+
+- What exactly do we need to talk about?
+
+1. Tech stack
+
+- Here’s our tech stack. This is why we chose it. This is what we’ve learned from it. If we could do everything all over again, this is what we would do differently.
+
+2. Deployment process
+
+- This is pretty important as deploying is not something we learn in class.
+
+- Maybe spend 7 minutes on it?
+
+- What else can we talk about?
+
+1. Reviewal process (how we review PRs)
+
+2.  Niko having Eric do more API
+
+3. Our 3-repo model
+
+- Pretty important because since we have three repos, we are considered an _organization_ in GitHub, which prevented as from using one of the hosting services
+
+- We need to plan on how we want to tackle the work for the seminar
+
+	- Start assigning tasks by Thursday/Friday
+
+	- Will talk more about it tomorrow end of class
+
+ 
+
+7. Bao’s work
+
+- Bao has started working on feature 6
+
+- He will not merge his work to dev. Instead, he will make a temporary branch, which then will be merged to dev once the sprint is over.
 
