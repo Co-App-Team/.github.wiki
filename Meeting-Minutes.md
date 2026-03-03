@@ -11,6 +11,7 @@
 | [February 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-16-2026) | 19:00 | 35 mins |
 | [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
 | [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
+| [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins|
 
 # Sprint 1
 
@@ -597,3 +598,38 @@ Niko
 
 - He will not merge his work to dev. Instead, he will make a temporary branch, which then will be merged to dev once the sprint is over.
 
+---
+
+## March 03, 2026
+
+The team discussed options and has agreed to present the techniques seminar using these 3 topics:
+Our hosting solution
+Our authentication 
+Our project structure (3 repos)
+
+The goal of the seminar (for each topic) should be to discuss the design decisions made, their rationale, and how they have impacted the project. Note that it was mentioned that our goal should be to talk about it from a design perspective, as opposed to talking about the bugs and errors on their own.
+
+For hosting, some decisions to discuss might be:
+- The options we considered (onrender, Aidan's server, and any others)
+- Why we chose onrender
+- How choosing onrender caused mail, third party cookie, and routing issues
+
+For authentication, some decisions to discuss might be:
+- The auth options we considered
+- Why we chose JWT
+- How the JWT flow works 
+- CORS issues 
+
+For project structure, some decisions to discuss might be:
+- The debate between uni-repo and multi-repo 
+- How/why issues and documentation are structured as they are
+- How the PR review process goes
+- How implementing CI/CD early helped PR review
+
+When discussing task assignment we agreed to map topics based on what people worked on, and to have some people work on slide design and keeping the presentation looking/flowing nicely. Task assignments are as follows:
+
+- Aidan: Hosting and Auth
+- Bao: Auth
+- Eric: Project structure
+- Geet: Hosting
+- Niko/Kate: Slideshow
