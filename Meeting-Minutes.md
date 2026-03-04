@@ -11,7 +11,7 @@
 | [February 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-16-2026) | 19:00 | 35 mins |
 | [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
 | [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
-| [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins|
+| [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins |
 
 # Sprint 1
 
