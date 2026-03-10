@@ -646,12 +646,12 @@ Here are the formatted meeting minutes based on your notes and the previous samp
 
 ## March 09, 2026
 
-1. Backend Exception Tech Debt Refactor
+1. Geet's Assigned Tasks:
 - Discussed the plan for refactoring backend exceptions.
 - Outstanding tasks:
 	- Load testing.
 	- Remaining integration tests.
-- Geet to review exception standards and DTO validation standards to determine if changes are needed.
+- Reviewed exception standards and DTO validation standards and determined very few changes are actually needed.
 
 2. Team Member Updates
 
@@ -693,7 +693,7 @@ Here are the formatted meeting minutes based on your notes and the previous samp
 	- **Deadlines:** Concerns raised regarding setting and following deadlines. If a deadline is missed, communication is required immediately rather than waiting.
 	- **PR Scoping:** Pull Requests should be smaller and better scoped.
 	- **CI Stability:** CI runner issues caused delays; merges to main should happen a few days prior to deadlines.
-	- **Documentation:** Need more review across features for API docs.
+	- **Documentation:** Need more review across features by more people for API docs.
 - **Action Items:**
 	- Add deadline review and revision as a standing item in weekly meetings.
 
@@ -703,13 +703,13 @@ Here are the formatted meeting minutes based on your notes and the previous samp
 - **Proposed Solutions:**
 	- Switch to a personal server (Aiden) to bypass browser restrictions on third-party cookies.
 	- Implement a popup on login warning users to enable third-party cookies if staying on OnRender.
-- **Decision:** Explore the personal server option to avoid evaluation issues.
+- **Decision:** Most people don't see switching our hosting as vital so the pop option seems ideal.
 
 5. Scope & Feature 7
 
 - Proposal to start Feature 7 now that backend work is progressing.
-- Consensus: Mostly "No" (except Aiden), prefer to focus on current work quality.
-- Action: Ask the professor if implementing additional features will impact marks.
+- Consensus: Mostly "No", prefer to focus on current work quality.
+- Action: Ask the professor if implementing additional features will impact marks an look back at this next week.
 
 6. Presentation
 
