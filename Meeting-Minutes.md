@@ -12,6 +12,7 @@
 | [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
 | [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
 | [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins |
+| [March 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-09-2026) | 19:00 | 50 mins |
 
 # Sprint 1
 
@@ -633,3 +634,90 @@ When discussing task assignment we agreed to map topics based on what people wor
 - Eric: Project structure
 - Geet: Hosting
 - Niko/Kate: Slideshow
+
+
+---
+
+## March 09, 2026
+
+Here are the formatted meeting minutes based on your notes and the previous samples.
+
+---
+
+## March 09, 2026
+
+1. Backend Exception Tech Debt Refactor
+- Discussed the plan for refactoring backend exceptions.
+- Outstanding tasks:
+	- Load testing.
+	- Remaining integration tests.
+- Geet to review exception standards and DTO validation standards to determine if changes are needed.
+
+2. Team Member Updates
+
+**Aiden**
+- Started work on Feature 6.
+- Reworked styling on the frontend (approved); Kate to review as well since it affects other pages.
+- Added CD pipeline to the frontend (push image to Dockerhub via Actions).
+
+**Bao**
+- Feature 6 is 80% complete; API exported for Aiden to test.
+- Working on CI integration.
+- Ran security analysis; identified ~30 code smells/issues.
+- Found a bug: clicking "edit" causes values to disappear.
+
+**Eric**
+- Finished starting point for development on Feature 3.
+- Code updates may have broken previous features (needs investigation).
+- Will be conducting mutation testing.
+
+**Geet**
+- Working on load testing and remaining integration tests.
+- Finishing the exception refactor.
+- Has not started specific feature work yet.
+
+**Kate**
+- Has not started working on feature.
+
+**Niko**
+- Feature 3 work ongoing.
+- Slides finished.
+- Moderate rework to frontend design completed.
+
+3. Sprint 2 Retrospective
+
+- **What went well:**
+	- Team is ahead of schedule.
+	- Backend collaboration worked well.
+- **Areas for improvement:**
+	- **Deadlines:** Concerns raised regarding setting and following deadlines. If a deadline is missed, communication is required immediately rather than waiting.
+	- **PR Scoping:** Pull Requests should be smaller and better scoped.
+	- **CI Stability:** CI runner issues caused delays; merges to main should happen a few days prior to deadlines.
+	- **Documentation:** Need more review across features for API docs.
+- **Action Items:**
+	- Add deadline review and revision as a standing item in weekly meetings.
+
+4. Hosting & Third-Party Cookies
+
+- **Issue:** OnRender requires third-party cookies to be enabled for authentication to work correctly.
+- **Proposed Solutions:**
+	- Switch to a personal server (Aiden) to bypass browser restrictions on third-party cookies.
+	- Implement a popup on login warning users to enable third-party cookies if staying on OnRender.
+- **Decision:** Explore the personal server option to avoid evaluation issues.
+
+5. Scope & Feature 7
+
+- Proposal to start Feature 7 now that backend work is progressing.
+- Consensus: Mostly "No" (except Aiden), prefer to focus on current work quality.
+- Action: Ask the professor if implementing additional features will impact marks.
+
+6. Presentation
+
+- Slides are completed (Niko).
+- Concerns raised regarding allowing live testing during the presentation.
+
+7. Questions for Professor
+
+- Do we need to fix all ~30 issues highlighted by the security analysis tool?
+- Will implementing Feature 7 help our marks?
+- Clarification on live testing during the presentation.
