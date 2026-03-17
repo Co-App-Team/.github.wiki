@@ -13,6 +13,7 @@
 | [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
 | [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins |
 | [March 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-09-2026) | 19:00 | 50 mins |
+| [March 016, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-09-2026) | 19:00 | 35 mins |
 
 # Sprint 1
 
@@ -635,13 +636,6 @@ When discussing task assignment we agreed to map topics based on what people wor
 - Geet: Hosting
 - Niko/Kate: Slideshow
 
-
----
-
-## March 09, 2026
-
-Here are the formatted meeting minutes based on your notes and the previous samples.
-
 ---
 
 ## March 09, 2026
@@ -721,3 +715,50 @@ Here are the formatted meeting minutes based on your notes and the previous samp
 - Do we need to fix all ~30 issues highlighted by the security analysis tool?
 - Will implementing Feature 7 help our marks?
 - Clarification on live testing during the presentation.
+
+---
+
+## March 16, 2026
+
+Todos:
+* Sequence diagrams
+* Testing plan
+    * Mutation testing needed
+* Mutation testing
+    * May need to outsource work using others computers
+    * Will get framework setup today at least and get back to everyone on what is needed
+* Frontend needs to close sonar issues
+
+Niko: 
+* Done feature work
+* Sequence diagrams and acceptance to do
+* Waiting on bug fix from geet but feature is already merged
+* 
+
+Bao: 
+* Done feature
+* Set up sonar scanning
+* Waiting on sequence diagram
+
+Eric:
+* Feature work done
+* Did sonar work
+* Starting on mutation testing, not much to do but time consuming to run 
+
+Aidan:
+* Done heavy lifting for feature tomorrow 
+* Pending approval rest should be done over the week
+* Todo: acceptance tests and sequence diagrams
+
+Geet:
+* Absent 
+
+Kate:
+* Looked at geets pr and left comment 
+* Has bug fix PRs out for feature 2
+* First feat 5 PR should be up soon
+
+Deadlines:
+* Friday is deadline for feature and mutation 
+* Monday for sequence diagrams and acceptance tests
+* Testing plan by Wednesday
