@@ -12,8 +12,10 @@
 | [February 23, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#february-23-2026) | 18:30 | 25 mins |
 | [March 02, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-02-2026) |19:00 | 36 mins |
 | [March 03, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-03-2026) | 12:30 | 20 mins |
+| **Sprint 3** |  |  |
 | [March 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-09-2026) | 19:00 | 50 mins |
 | [March 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-16-2026) | 19:00 | 35 mins |
+| [March 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-26-2026) | 10:45 | 75 mins |
 
 # Sprint 1
 
@@ -638,6 +640,8 @@ When discussing task assignment we agreed to map topics based on what people wor
 
 ---
 
+# Sprint 3
+
 ## March 09, 2026
 
 1. Geet's Assigned Tasks:
@@ -762,3 +766,8 @@ Deadlines:
 * Friday is deadline for feature and mutation 
 * Monday for sequence diagrams and acceptance tests
 * Testing plan by Wednesday
+
+---
+
+## March 26, 2026
+
