@@ -792,5 +792,14 @@ Because the backend returns 0 average rating for some companies, the frontend ne
 
 Backend team checked the code and realized that the minimum rating allowed is 1, so the frontend can interpret 0 as meaning no review => no need to make many requests.
 
+### Final presentation and live demo
+- Demo of the project (~6-7 minutes): Talk about our app, our features, and do a live demo - **Aidan, Kate and Nik share responsibility on this**
+- Some other ideas we can talk about:
+1. Pagination as optimization, as TA also suggested we talk about this - **Eric**
+2. Performance: how scalable is our app, how many requests in maximum can it handle per second/minute? - **Geet**
+3. Benefits of setting up CI/CD early: Sonar scan and codecov (good test => the majority of mutations get killed) - **Bao**
+4. Compare our UI with UMConnect UI - **Kate** 
+5. Compare our feature with UMConnect UI. Try to sell it as perfect complements rather than competitors - **Bao** 
+
 
 
