@@ -771,3 +771,26 @@ Deadlines:
 
 ## March 26, 2026
 
+### Tasks needed to be done before the end of Sprint 3:
+- **Geet**: Need to count the number of unit tests for feature 5 and include in testing plan (Deadline by 2:00pm Thursday)
+- There are some merge conflicts from `dev` to `main` and Aidan already resolved that by accepting all from `dev`. **Kate and Nik** need to review the PR to make sure everything is still working before merging to `main`
+- Make a release with tag `2.0.0` before the evaluation meeting with TA - **Bao**
+- Finalize release doc - **Bao**
+
+### Gemini quota
+
+Since we are using a free tier, we only have the constraint of 20 requests per day and 5 requests per minute. Some potential solutions:
+- Need to handle error message properly and show a meaningful message to the user
+- Switch to OpenAI: cost is still an issue. Even in the design of the current implementation, it is easy to do that, but team members don't have enough time to do so
+- Bring to the paid version when doing a live demo
+- In live demo, let students in the class use prod, and we demo in dev
+=> Conclusion is we need to handle the error message and throw a meaningful message to the frontend
+
+### Too many requests on the Company Wiki
+
+Because the backend returns 0 average rating for some companies, the frontend needs to fetch reviews of all of those companies to check whether there are no actual reviews or 0 average reviews => Too many requests and slow down the frontend.
+
+Backend team checked the code and realized that the minimum rating allowed is 1, so the frontend can interpret 0 as meaning no review => no need to make many requests.
+
+
+
