@@ -803,6 +803,10 @@ Backend team checked the code and realized that the minimum rating allowed is 1,
 4. Compare our UI with UMConnect UI - **Kate** 
 5. Compare our feature with UMConnect UI. Try to sell it as perfect complements rather than competitors - **Bao** 
 
+---
+
+# Sprint 4
+
 ## March 30, 2026
 
 ### Bugs
