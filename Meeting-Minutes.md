@@ -16,6 +16,8 @@
 | [March 09, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-09-2026) | 19:00 | 50 mins |
 | [March 16, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-16-2026) | 19:00 | 35 mins |
 | [March 26, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-26-2026) | 10:45 | 75 mins |
+| **Sprint 4** |  |  |
+| [March 30, 2026](https://github.com/Co-App-Team/.github/wiki/Meeting-Minutes#march-30-2026) | 19:00 | 90 mins |
 
 # Sprint 1
 
@@ -801,5 +803,125 @@ Backend team checked the code and realized that the minimum rating allowed is 1,
 4. Compare our UI with UMConnect UI - **Kate** 
 5. Compare our feature with UMConnect UI. Try to sell it as perfect complements rather than competitors - **Bao** 
 
+## March 30, 2026
+
+### Bugs
+
+Discussed a bug relating to int overflow errors and how to solve it. Decided to cap the number of positions in an application to some reasonable small number. 
+
+Discussed whether we should be able to have applications be able to go from Applied -> Not applied. Decided to allow the user to do this. 
+Discussed how to make this implementation as it requires backend fixes.
+
+Niko finds a bug where interviews still appear in the calendar if you change an interview status from interviewing to not applied
+
+Eric finds a bug where the job description being too long shows an error message about the job title being too long, instead of the description. Niko will fix.
+
+### Sprint 4 tasks
+
+Discussed meeting the rubric for sprint 4, including:
+- Making sure coding standards are described in our documentation
+
+
+### Project presentation
+
+Eric has something to lead with: 
+Was looking at stuff today, was realizing for this presentation we have 50% of the time to talk about what we built. 2 things:
+1. Should focus on a smaller number of things that are high impact/marketing value since 6-7 mins fills up fast
+2. Should focus on making the demo AS SMOOTH AS POSSIBLE. Eric thinks it would be worth the effort to for the demo point prod to a fresh DB instance (clear out prod or make new) with a demo ready config to make things go smoothly. He has a list of the things it would probably need. This should be set up in collaboration with whoever is doing the demo so all the pieces are there. 
+
+Niko agrees 
+
+We discuss options for clearing the prod DB.
+Bao likes the idea of having a demo specific DB. 
+We seem to all agree with this approach, Eric has already made the demo instance.
+
+#### Project Demo
+
+Bao thinks for the demo the best presenters would be the frontend people. 
+
+Aidan talks about presenting it as a user experience focus going through all of the steps of using the app to show all the features.
+Niko loved this and wants to do a skit. 
+
+Bao raises concerns about AI quotas, thinks we should do the AI stuff first so we don't run out of quota. Makes sense in the application use case flow. 
+
+Eric says we should probably be safe if we don't let the class see the URL, should try to find a way where we can do the demo purely based on what the best flow is. General agreement. 
+
+Eric wants to create an account using the noreply email to use for the demo 
+Eric has redeployed prod pointing to the demo DB 
+
+Niko asks if he can do the demo, he really wants to. 
+
+Eric says he wants to be involved in the demo
+With feature organization Eric thinks the best way to do the demo might be with 2 different types of user. One who is just getting started and one who has been using it (things like filtering)
+
+Eric says we should move to talking about the non-demo
+
+#### Non-demo part of presentation
+
+6-7 mins for this
+Eric says we should come up with 2-3 important things to focus on that make us look good and present our project well. 
+We learnt from our last presentation that we can't talk about everything, we need to scope appropriately.
+
+Bao talks about the work he did in the final presentation script doc regarding CI/CD and suggests using his point about UMConnect as a conclusion.
+
+Eric thinks we did a good job on:
+- testing 
+- CI/CD
+
+We're thinking the demo is more the "pitch" and the dev process is more about how we did it all. 
+
+Discussing ideas for what to talk about, no one has great inspiration
+Bao likes talking about CI/CD and security scanning, might have been good to do security scanning earlier so we didn't build them up over time. 
+
+We agreed to agree on preliminary topics before leaving this meeting.
+
+Eric reiterates his concerns about presenting the project in a negative light because being rated by our peers.
+
+Niko likes Bao's idea for security scanning and CI/CD, Eric agrees.
+Friday is Good Friday, TA meeting will still happen lol.
+
+We could talk about testing, but we feel like it would just be "oh look at this big number of tests and how big it is" 
+
+It was suggested we talk about scalability which we could wrap pagination into.
+Niko votes for scalability 
+Concerns are raised about how much we would actually have to talk about with regard to scalability.
+
+We can talk about how we were well organized and kept on top of things, generally good development process.
+
+Agreed topic list:
+1. CI Security Scanning 
+2. Scalability
+3. Development process/organization 
+
+### Task Assignment
+
+Niko proposes a task split of:
+- Frontend demo
+- Backend rest of presentation
+
+but Eric wants to work on the demo.
+
+Aidan says he can hop on demo work making a 3/3 split 
+
+Final task breakup is:
+- Demo: Niko, Eric, Aidan
+- Dev process: Kate, Bao, Geet
+
+Kate says she wants to be part of the demo 
+Bao and Geet propose doing the meme with Bao, Niko loves it
+
+Geet volunteers to do the section on scalability and performance 
+Bao says he can wrap testing into the CI section 
+Kate will do the development process section 
+
+Action items
+- @kate Set limit on number of positions for a posting
+- @geet Make it so users can go from Applied to not applied for an application
+- @nik @geet @kate The bug where you go from interviewing to not applied and the interview still shows up in the calendar
+- @nik will fix the error message for job descriptions being too long in the experience form
+- @geet Do the section of the presentation on scalability and performance
+- @bao has done the CI/security and can wrap testing into it
+- @kate Do the section of the presentation on development process/organization
+- @aidan @nik @eric will meet to discuss the demo
 
 
